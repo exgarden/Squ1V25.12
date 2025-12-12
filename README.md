@@ -28,3 +28,28 @@ export default {
 - Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
 - Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
 - Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+src/
+├── components/
+│   ├── dashboard/     (StatsCard, ProgressChart, ActivityFeed)
+│   ├── finny/         (FinnyAvatar, FinnyDialog, FinnyTip)
+│   ├── layout/        (Header, Sidebar)
+│   ├── lessons/       (LessonCard, ModuleSection, Quiz)
+│   ├── rewards/       (AchievementBadge, EscrowBalance)
+│   └── squareone/     (SquareOneApp)
+├── data/
+│   ├── achievements.ts
+│   ├── finny-messages.ts
+│   └── lessons.ts
+├── hooks/
+│   ├── useFinny.ts
+│   └── useProgress.ts
+├── lib/
+│   └── firebase.ts    (placeholder)
+├── pages/
+│   ├── Achievements.tsx
+│   ├── Dashboard.tsx
+│   ├── LandingPage.tsx
+│   ├── Lessons.tsx
+│   └── Rewards.tsx
+└── types/
+    └── index.ts
