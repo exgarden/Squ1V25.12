@@ -4,41 +4,47 @@
 
 @layer base {
   :root {
-    --background: 222 47% 6%;
+    /* SquareOne.Finance Dark Theme */
+    --background: 0 0% 4%;
     --foreground: 210 40% 98%;
 
-    --card: 222 47% 8%;
+    --card: 240 6% 10%;
     --card-foreground: 210 40% 98%;
 
-    --popover: 222 47% 8%;
+    --popover: 240 6% 10%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 263 70% 50%;
+    /* Primary: Blue-purple gradient base */
+    --primary: 239 84% 67%;
     --primary-foreground: 210 40% 98%;
 
-    --secondary: 217 33% 17%;
+    --secondary: 240 4% 16%;
     --secondary-foreground: 210 40% 98%;
 
-    --muted: 217 33% 17%;
+    --muted: 240 4% 16%;
     --muted-foreground: 215 20% 65%;
 
-    --accent: 199 89% 48%;
-    --accent-foreground: 222 47% 6%;
+    /* Accent: Cyan */
+    --accent: 187 94% 43%;
+    --accent-foreground: 0 0% 4%;
 
     --destructive: 0 63% 31%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 217 33% 17%;
-    --input: 217 33% 17%;
-    --ring: 263 70% 50%;
+    --border: 240 4% 16%;
+    --input: 240 4% 16%;
+    --ring: 239 84% 67%;
 
     --radius: 0.75rem;
 
-    --crypto-purple: 263 70% 50%;
-    --crypto-blue: 199 89% 48%;
-    --crypto-cyan: 187 92% 69%;
-    --crypto-gold: 45 93% 47%;
-    --crypto-green: 142 71% 45%;
+    /* SquareOne Custom Colors */
+    --sq-primary-start: 239 84% 67%;
+    --sq-primary-end: 271 81% 56%;
+    --sq-accent: 187 94% 43%;
+    --sq-success: 160 84% 39%;
+    --sq-warning: 38 92% 50%;
+    --sq-gold: 45 93% 47%;
+    --sq-xp: 271 81% 56%;
   }
 }
 
@@ -53,7 +59,19 @@
 
 @layer utilities {
   .gradient-text {
-    @apply bg-gradient-to-r from-purple-400 via-cyan-400 to-blue-500 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-indigo-400 via-purple-400 to-cyan-400 bg-clip-text text-transparent;
+  }
+  
+  .gradient-primary {
+    @apply bg-gradient-to-r from-indigo-500 to-purple-600;
+  }
+  
+  .gradient-accent {
+    @apply bg-gradient-to-r from-cyan-400 to-blue-500;
+  }
+  
+  .gradient-gold {
+    @apply bg-gradient-to-r from-amber-400 to-yellow-500;
   }
   
   .gradient-border {
@@ -63,18 +81,48 @@
   .gradient-border::before {
     content: '';
     @apply absolute inset-0 rounded-lg p-[1px];
-    background: linear-gradient(135deg, hsl(263 70% 50%), hsl(199 89% 48%));
+    background: linear-gradient(135deg, hsl(239 84% 67%), hsl(271 81% 56%));
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
     mask-composite: exclude;
   }
   
+  .glow-primary {
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.3), 0 0 40px rgba(99, 102, 241, 0.1);
+  }
+  
   .glow-purple {
     box-shadow: 0 0 20px rgba(139, 92, 246, 0.3), 0 0 40px rgba(139, 92, 246, 0.1);
   }
   
-  .glow-blue {
+  .glow-cyan {
     box-shadow: 0 0 20px rgba(6, 182, 212, 0.3), 0 0 40px rgba(6, 182, 212, 0.1);
+  }
+  
+  .glow-gold {
+    box-shadow: 0 0 20px rgba(245, 158, 11, 0.3), 0 0 40px rgba(245, 158, 11, 0.1);
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 hover:border-indigo-500/50 hover:shadow-lg hover:shadow-indigo-500/10;
+  }
+
+  .finny-bounce {
+    animation: finny-bounce 2s ease-in-out infinite;
+  }
+
+  @keyframes finny-bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  .xp-pulse {
+    animation: xp-pulse 1.5s ease-in-out infinite;
+  }
+
+  @keyframes xp-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
   }
 }

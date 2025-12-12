@@ -1,7 +1,7 @@
-import { CryptoLearnApp } from "@/components/crypto-learn";
+import { SquareOneApp } from "@/components/squareone";
 
 function Home() {
-  return <CryptoLearnApp />;
+  return <SquareOneApp />;
 }
 
 export default Home
