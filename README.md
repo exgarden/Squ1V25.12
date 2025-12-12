@@ -32,27 +32,53 @@ export default {
 
 
 src/
+
 ├── components/
+
 │   ├── dashboard/     (StatsCard, ProgressChart, ActivityFeed)
+
+
 │   ├── finny/         (FinnyAvatar, FinnyDialog, FinnyTip)
+
 │   ├── layout/        (Header, Sidebar)
+
 │   ├── lessons/       (LessonCard, ModuleSection, Quiz)
+
 │   ├── rewards/       (AchievementBadge, EscrowBalance)
+
 │   └── squareone/     (SquareOneApp)
+
 ├── data/
+
 │   ├── achievements.ts
+
 │   ├── finny-messages.ts
+
 │   └── lessons.ts
+
 ├── hooks/
+
 │   ├── useFinny.ts
+
 │   └── useProgress.ts
+
 ├── lib/
+
 │   └── firebase.ts    (placeholder)
+
 ├── pages/
+
 │   ├── Achievements.tsx
+
 │   ├── Dashboard.tsx
+
 │   ├── LandingPage.tsx
+
 │   ├── Lessons.tsx
+
 │   └── Rewards.tsx
+
 └── types/
+
+    
     └── index.ts
